@@ -118,8 +118,9 @@ Currently exploring **Darnit**, **gittuf**, and software supply chain security.
 
 ## 🗺️ The Marauder's Map
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yummyPancake2607&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F0C75E&area=true&hide_border=true&custom_title=Commit%20Chronicles" alt="Contribution Activity"/>
-
+<p align="center">
+  <img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=yummyPancake2607&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F0C75E&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+</p>
 ---
 
 ## 🐍 The Contribution Serpent
